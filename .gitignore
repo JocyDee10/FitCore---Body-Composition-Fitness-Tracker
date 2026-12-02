@@ -1,0 +1,23 @@
+
+# Compiled object files
+*.o
+
+# Executable files
+FitCore
+*.exe
+a.out
+
+# Temporary files
+*~
+*.tmp
+
+# Editor files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+
+//I'm still figuring out GitHub; please be patient!
