@@ -276,13 +276,15 @@ The program also uses getline to allow member names
 to contain spaces.
 
 
+
 ## UML Class Diagram
 
 The UML diagram shows the three classes, private data
 members, public functions, constructors, and composition
 relationships used in FitCore.
 
-![FitCore UML Diagram](UML/UML Lab3 2.0.png)
+![FitCore UML Diagram](UML/FitCore.png)
+
 
 ## Project File Structure
 
