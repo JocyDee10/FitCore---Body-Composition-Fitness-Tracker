@@ -365,9 +365,38 @@ The following is an example of the program's main menu.
 Enter selection:
 ```
 
-## Program Screenshot
 
-![FitCore Program Screenshot](Screenshots/FitCoreMenu.png)
+## Program Screenshots
+
+### Main Menu
+
+The main menu allows users to access all the
+features available in FitCore.
+
+![FitCore Main Menu](Screenshots/FitCoreMenu.png)
+
+### Entering Workout Durations
+
+This demonstrates how FitCore stores seven workout
+durations using a fixed-size array.
+
+![Workout Entry](Screenshots/FitCoreWorkoutEntry.png)
+
+### Weekly Fitness Summary
+
+This demonstrates the program's ability to calculate
+the total, longest, shortest, and average workout
+durations using fictional test data.
+
+![Weekly Summary](Screenshots/FitCoreSummary.png)
+
+### Input Validation
+
+This demonstrates how FitCore handles invalid
+menu selections without crashing.
+
+![Input Validation](Screenshots/FitCoreValidation.png)
+
 
 ## Testing
 
