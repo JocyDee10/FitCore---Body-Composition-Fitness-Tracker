@@ -275,6 +275,7 @@ The program checks for:
 The program also uses getline to allow member names
 to contain spaces.
 
+
 ## UML Class Diagram
 
 The UML diagram shows the three classes, private data
