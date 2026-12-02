@@ -282,7 +282,7 @@ The UML diagram shows the three classes, private data
 members, public functions, constructors, and composition
 relationships used in FitCore.
 
-![FitCore UML Diagram](UML/FitCore.png)
+![FitCore UML Diagram](UML/UML Lab3 2.0.png)
 
 ## Project File Structure
 
