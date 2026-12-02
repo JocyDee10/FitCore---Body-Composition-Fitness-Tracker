@@ -286,32 +286,40 @@ relationships used in FitCore.
 ![FitCore UML Diagram](UML/FitCore.png)
 
 
+
 ## Project File Structure
 
 ```text
 FitCore/
 |
-|-- BodyProfile.h
-|-- BodyProfile.cpp
-|-- WorkoutProfile.h
-|-- WorkoutProfile.cpp
-|-- Member.h
-|-- Member.cpp
-|-- main.cpp
-|-- Makefile
-|-- README.md
+|-- src/
+|   |-- BodyProfile.cpp
+|   |-- WorkoutProfile.cpp
+|   |-- Member.cpp
+|   |-- main.cpp
+|
+|-- include/
+|   |-- BodyProfile.h
+|   |-- WorkoutProfile.h
+|   |-- Member.h
 |
 |-- UML/
-|   |-- FitCore.puml
+|   |-- README.md
 |   |-- FitCore.png
 |
 |-- Screenshots/
+|   |-- README.md
 |   |-- FitCoreMenu.png
+|   |-- FitCoreWorkoutEntry.png
+|   |-- FitCoreSummary.png
+|   |-- FitCoreValidation.png
 |
-|-- Presentation/
-|
-|-- ACCA_Poster/
+|-- Makefile
+|-- .gitignore
+|-- README.md
 ```
+
+
 
 ## How to Compile
 
@@ -324,7 +332,7 @@ make
 The program can also be compiled manually.
 
 ```bash
-g++ main.cpp Member.cpp BodyProfile.cpp WorkoutProfile.cpp -o FitCore
+g++ -std=c++11 -Iinclude src/main.cpp src/Member.cpp src/BodyProfile.cpp src/WorkoutProfile.cpp -o FitCore
 ```
 
 ## How to Run
@@ -340,6 +348,7 @@ To remove the executable and object files, enter:
 ```bash
 make clean
 ```
+
 
 ## Sample Output
 
