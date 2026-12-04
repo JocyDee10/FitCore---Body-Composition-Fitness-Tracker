@@ -477,7 +477,7 @@ to create a complete application.
 
 - GitHub Repository: [You're here!]
 - YouTube Presentation: [[Check out my Video](https://youtu.be/APv04gdy_K0)]
-- LinkedIn Post: [[Insert LinkedIn Link] (https://lnkd.in/p/gPxqAdfi)]
+- LinkedIn Post: [[Check out my post](https://lnkd.in/p/gPxqAdfi)]
 
 ---
 
